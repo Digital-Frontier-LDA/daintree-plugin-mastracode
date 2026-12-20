@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_mastracode",
+  "project_id": "85529716-81fe-4c40-a94d-a92696de7964"
+}
